@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DenisStudio</title>
+<meta name="description" content="DenisStudio makes shooting games. Our next shooter is planned in Unreal Engine 5.9 for PC, then PS5.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="claude:search" content="Website of DenisStudio, a small independent studio that makes shooting games. Visitors shoot the eyes in the trees on the opening scene, then see its upcoming Unreal Engine 5.9 shooter, the plan toward a PS5 disc, and a contact link, in English or French. Blood-red night landscape with a dog and a kennel. Game studio homepage, landing page, shooting gallery.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Figtree:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:dark;--red:#c4102c;--deep:#8d0a20;--ink:#17060b;--bone:#ffeadd;--mint:#7dffd0}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--ink);color:var(--bone);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Bowlby One",Impact,sans-serif;font-weight:400;line-height:1.08;margin:0;text-wrap:balance}
+h2{font-size:clamp(30px,5vw,46px)}h3{font-size:clamp(25px,3.4vw,34px)}
+p{margin:0;max-width:60ch}a{color:inherit}
+.in{max-width:1240px;margin:auto;padding-inline:max(16px,4vw)}
+.band{padding-block:clamp(48px,7vw,92px)}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:6px;background:var(--mint);color:var(--ink);font-weight:700;text-decoration:none}
+:focus-visible{outline:3px solid var(--mint);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+#top{position:relative;background:linear-gradient(#c4102c,#e0394a);min-height:720px;overflow:hidden}
+#scene{position:absolute;inset:0;width:100%;height:100%}
+#top .in{position:relative}
+nav{display:flex;flex-wrap:wrap;align-items:center;gap:0 22px;padding-block:12px}
+nav a,nav button{min-height:44px;display:inline-flex;align-items:center;font:600 16px Figtree,sans-serif;color:var(--bone);text-decoration:none;background:none;border:0;padding:0;cursor:pointer}
+nav a:hover,nav button:hover{text-decoration:underline;text-underline-offset:5px}
+nav .logo{font:400 20px "Bowlby One",Impact,sans-serif;margin-right:auto}
+.hero{max-width:520px;padding-top:clamp(20px,4vw,48px)}
+.hero h1{font-size:clamp(32px,5.4vw,52px)}
+.hero p.score{margin:16px 0 0;font-weight:600}.score b{font:400 24px "Bowlby One",Impact,sans-serif;color:var(--mint)}
+#top{cursor:crosshair;touch-action:manipulation}.eye{transition:opacity .12s}.eye.hit{opacity:0}#shot{pointer-events:none}
+.hero p{margin:16px 0 22px;max-width:40ch;font-size:18px}
+</style>
+<header id="top">
+<svg id="scene" viewBox="0 0 1200 720" preserveAspectRatio="xMidYMax slice" role="img" aria-label="A dog sits beside its kennel at night while eyes watch from the trees">
+<defs><linearGradient id="mo" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff3e6"/><stop offset="1" stop-color="#ffc9b0"/></linearGradient>
+<linearGradient id="lit" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffd9b8"/><stop offset="1" stop-color="#ff8a5c"/></linearGradient></defs>
+<circle cx="900" cy="235" r="118" fill="url(#mo)"/><g fill="#f5b49b"><circle cx="865" cy="200" r="20"/><circle cx="935" cy="262" r="28"/><circle cx="930" cy="180" r="10"/></g>
+<path d="M0 470Q160 385 330 445T660 430T960 410T1200 450V720H0Z" fill="#a80d27"/>
+<path d="M0 520Q210 450 420 505T830 480T1200 510V720H0Z" fill="#7a0a1f"/>
+<!-- tall figure -->
+<g fill="#4a0615"><path d="M742 486Q738 420 746 388Q748 372 756 372Q765 372 766 388Q774 420 770 486L763 486L757 432L750 486Z"/><path d="M747 394Q730 430 733 462M766 394Q782 430 779 462" stroke="#4a0615" stroke-width="5" fill="none" stroke-linecap="round"/></g>
+<circle cx="753" cy="382" r="2" fill="#7dffd0"/><circle cx="760" cy="382" r="2" fill="#7dffd0"/>
+<!-- trees -->
+<g fill="#3a0511"><g transform="translate(0 274) scale(1 .62)"><path d="M70 720Q88 560 78 400Q74 330 60 270Q92 330 98 385Q110 330 142 290Q116 360 112 430Q112 580 138 720Z"/><path d="M82 440Q40 400 12 390Q50 392 84 420ZM108 450Q150 410 186 404Q150 424 112 476Z"/></g>
+<path d="M1070 720Q1092 560 1082 380Q1078 310 1050 250Q1090 300 1100 350Q1112 290 1150 240Q1124 320 1118 400Q1118 580 1150 720Z"/><path d="M1086 430Q1040 390 1000 386Q1046 384 1088 408ZM1114 440Q1160 400 1200 396V404Q1160 420 1116 466Z"/>
+<path d="M0 640Q40 540 100 590Q150 520 210 600Q260 560 300 650L320 720H0Z"/><path d="M900 720Q920 610 980 630Q1010 560 1070 600Q1130 540 1200 610V720Z"/></g>
+<path d="M0 640Q250 575 600 600T1200 625V720H0Z" fill="#17060b"/>
+<!-- kennel -->
+<path d="M560 612L790 612L860 640L620 640Z" fill="#0b0205"/>
+<path d="M612 512H756V614H612Z" fill="#5d0a1b"/><path d="M756 512L790 500V604L756 614Z" fill="#36050f"/>
+<path d="M612 537H756M612 562H756M612 587H756" stroke="#430713" stroke-width="3"/>
+<path d="M596 518L684 440L772 518L756 524L684 460L612 524Z" fill="#ffeadd"/><path d="M684 440L722 430L806 502L772 518Z" fill="#d99a86"/><path d="M612 520L684 458L756 520Z" fill="#5d0a1b"/>
+<path d="M652 614V562Q652 530 684 530Q716 530 716 562V614Z" fill="url(#lit)"/>
+<path d="M652 614L632 640H738L716 614Z" fill="#ff8a5c" opacity=".35"/>
+<!-- dog -->
+<path d="M440 628Q470 640 560 630L590 622Q520 612 440 628Z" fill="#0b0205"/>
+<path d="M556 620Q566 560 536 524L548 506L574 502Q578 494 566 484L540 474L530 448L518 470Q500 476 496 500Q488 536 472 560Q456 586 462 620Q440 618 432 596Q424 606 436 622Q446 632 470 630H566Q568 622 556 620Z" fill="#17060b"/>
+<path d="M530 448L540 474L566 484Q578 494 574 502" fill="none" stroke="#ffb59f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M504 512Q520 524 538 522" stroke="#7dffd0" stroke-width="6" fill="none"/><circle cx="522" cy="530" r="6" fill="#7dffd0"/><circle cx="545" cy="486" r="3.5" fill="#ffeadd"/>
+<g id="eyes"></g><g id="shot" fill="none" stroke="#ffeadd" stroke-width="4" opacity="0"><circle r="20"/><path d="M0-32V-12M0 12V32M-32 0H-12M12 0H32"/></g>
+</svg>
+<div class="in">
+<nav aria-label="Main"><a class="logo" href="#top">DenisStudio</a><a href="#games" data-fr="Le jeu">The game</a><a href="#road" data-fr="Vers la PS5">Road to PS5</a><a href="#contact">Contact</a><button id="lang" type="button" aria-label="Passer en français">Français</button></nav>
+<div class="hero"><h1 data-fr="DenisStudio fait des jeux de tir">DenisStudio makes shooting games</h1>
+<p data-fr="Notre prochain jeu de tir est prévu sous Unreal Engine 5.9, sur PC d’abord, puis sur PS5.">Our next shooter is planned in Unreal Engine 5.9, on PC first, then on PS5.</p>
+<a class="btn" href="#games" data-fr="Voir le jeu">See the game</a>
+<p class="score"><span data-fr="Tire sur les yeux. Touchés :">Shoot the eyes. Hits:</span> <b id="hits">0</b></p></div>
+</div>
+</header>
+
+<style>
+.game{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch}
+.game svg{display:block;width:100%;height:100%;min-height:300px;max-height:480px}
+.game>div{align-self:center;padding:clamp(28px,5vw,72px)}
+.game p{margin-top:14px}.game .st{font-weight:700;margin-top:18px}
+#games .d{background:var(--bone);color:var(--ink)}
+@media(max-width:640px){.game{grid-template-columns:minmax(0,1fr)}.game svg{height:260px;min-height:0}}
+</style>
+<main>
+<section id="games" aria-label="Our next shooter">
+<article class="game d"><svg viewBox="0 0 600 420" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Shooting range targets seen through a crosshair"><rect width="600" height="420" fill="#ffb59f"/><path d="M0 250Q150 180 310 235T600 215V420H0Z" fill="#d9705f"/><path d="M0 318Q300 280 600 318V420H0Z" fill="#3a0511"/>
+<g id="t"><path d="M122 230V330M178 230V330" stroke="#17060b" stroke-width="10"/><circle cx="156" cy="196" r="70" fill="#8d0a20"/><circle cx="150" cy="190" r="70" fill="#ffeadd"/><circle cx="150" cy="190" r="50" fill="#c4102c"/><circle cx="150" cy="190" r="30" fill="#ffeadd"/><circle cx="150" cy="190" r="12" fill="#c4102c"/><g fill="#17060b"><circle cx="172" cy="160" r="6"/><circle cx="128" cy="216" r="6"/></g></g>
+<path d="M480 215V322" stroke="#17060b" stroke-width="8"/><circle cx="484" cy="194" r="38" fill="#8d0a20"/><circle cx="480" cy="190" r="38" fill="#ffeadd"/><circle cx="480" cy="190" r="25" fill="#c4102c"/><circle cx="480" cy="190" r="10" fill="#ffeadd"/>
+<path d="M330 236V350M390 236V350" stroke="#17060b" stroke-width="12"/><circle cx="367" cy="183" r="88" fill="#8d0a20"/><circle cx="360" cy="176" r="88" fill="#ffeadd"/><circle cx="360" cy="176" r="64" fill="#c4102c"/><circle cx="360" cy="176" r="40" fill="#ffeadd"/><circle cx="360" cy="176" r="17" fill="#c4102c"/>
+<g fill="none" stroke="#17060b" stroke-width="9"><circle cx="360" cy="176" r="112"/><path d="M360 34V130M360 222V318M218 176H314M406 176H502"/></g><circle cx="360" cy="176" r="6" fill="#7dffd0"/></svg>
+<div><h3 data-fr="Notre prochain jeu de tir">Our next shooter</h3><p data-fr="Un jeu de tir sous Unreal Engine 5.9, pensé pour la manette. Son nom et son univers seront annoncés plus tard.">A shooting game in Unreal Engine 5.9, planned for controller play. Its name and setting will be announced later.</p><p class="st" data-fr="Prévu sur PC, puis PS5">Planned for PC, then PS5</p></div></article>
+</section>
+
+<style>
+#road{background:var(--red)}
+#road .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,72px)}
+#road p{margin-top:16px}
+#road ol{list-style:none;margin:0;padding:0}
+#road li{position:relative;padding:0 0 28px 44px}
+#road li::before{content:"";position:absolute;left:0;top:3px;width:22px;height:22px;border-radius:50%;border:4px solid var(--bone);background:var(--red);z-index:1}
+#road li::after{content:"";position:absolute;left:9px;top:20px;bottom:-6px;width:4px;background:var(--bone)}
+#road li:last-child{padding-bottom:0}#road li:last-child::after{display:none}
+#road li.now::before{background:var(--mint)}
+#road b{display:block;font-size:20px;line-height:1.3}
+@media(max-width:760px){#road .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="road" class="band"><div class="in">
+<div><h2 data-fr="Du PC jusqu’au disque PS5">From PC to a PS5 disc</h2><p data-fr="Notre jeu de tir commence sur PC. Voici le chemin prévu ; aucune étape n’est encore validée par une console ou un éditeur.">Our shooter starts on PC. This is the route we plan to take; no console maker or publisher has signed on yet.</p></div>
+<ol>
+<li class="now"><b data-fr="Prototype sur PC">PC prototype</b><span data-fr="Une démo courte et finie sous Unreal Engine 5.9. C’est l’étape actuelle.">A short, finished demo in Unreal Engine 5.9. This is the current step.</span></li>
+<li><b data-fr="Demande d’accès PlayStation">PlayStation access</b><span data-fr="Présenter la démo pour obtenir les outils de développement.">Present the demo to apply for the development tools.</span></li>
+<li><b data-fr="Version PS5 et certification">PS5 version and certification</b><span data-fr="Optimiser, tester sur console, corriger.">Optimise, test on the console, fix.</span></li>
+<li><b data-fr="Disque en boîte">Boxed disc</b><span data-fr="Avec un éditeur, commandé avant la date limite du 1er décembre 2027.">With a publisher, ordered before the 1 December 2027 deadline.</span></li>
+</ol></div></section>
+
+<style>
+#contact{background:var(--ink)}
+#contact .in{display:flex;flex-wrap:wrap;gap:28px 64px;align-items:end;justify-content:space-between}
+#contact p{margin-top:14px}
+footer{background:#0b0205;padding-block:26px;font-size:14px}
+footer p{max-width:none}
+</style>
+<section id="contact" class="band"><div class="in"><div><h2 data-fr="Éditeur, testeur ou joueur ?">Publisher, tester or player?</h2><p data-fr="Suis le jeu et écris-nous sur GitHub.">Follow the game and reach us on GitHub.</p></div><a class="btn" href="https://github.com/castelog836-art" data-fr="Ouvrir GitHub">Open GitHub</a></div></section>
+</main>
+<footer><div class="in"><p data-fr="© 2026 DenisStudio. Studio indépendant, sans lien avec Sony ou Epic Games.">© 2026 DenisStudio. Independent studio, not affiliated with Sony or Epic Games.</p></div></footer>
+
+<script>
+{
+const pairs=[[96,575,8],[150,612,7],[230,640,6],[1100,470,9],[985,655,7],[1060,628,6],[330,560,4],[862,560,4],[455,674,8],[770,670,8]];
+const g=document.getElementById('eyes'),svg=document.getElementById('scene');
+g.innerHTML=pairs.map(([x,y,r])=>'<g class="eye">'+[-1,1].map(s=>`<g transform="translate(${x+s*r*1.5} ${y})"><circle r="${r}" fill="#7dffd0"/><circle class="p" r="${r*.45}" fill="#17060b"/></g>`).join('')+'</g>').join('');
+const pupils=[...g.querySelectorAll('.p')];
+document.getElementById('top').addEventListener('pointermove',e=>{
+  const m=svg.getScreenCTM();if(!m)return;
+  const q=new DOMPoint(e.clientX,e.clientY).matrixTransform(m.inverse());
+  pupils.forEach((p,i)=>{const [x,y,r]=pairs[i>>1],a=Math.atan2(q.y-y,q.x-x);p.setAttribute('cx',Math.cos(a)*r*.45);p.setAttribute('cy',Math.sin(a)*r*.45)});
+});
+const eyes=[...g.children],shot=document.getElementById('shot'),hits=document.getElementById('hits');let n=0,tm;
+document.getElementById('top').addEventListener('click',e=>{
+  const m=svg.getScreenCTM();if(!m||e.target.closest('a,button'))return;
+  const q=new DOMPoint(e.clientX,e.clientY).matrixTransform(m.inverse());
+  shot.setAttribute('transform',`translate(${q.x} ${q.y})`);shot.setAttribute('opacity',1);clearTimeout(tm);tm=setTimeout(()=>shot.setAttribute('opacity',0),180);
+  const i=pairs.findIndex(([x,y,r],k)=>!eyes[k].classList.contains('hit')&&Math.hypot(q.x-x,q.y-y)<r*2.5+10);
+  if(i<0)return;
+  eyes[i].classList.add('hit');hits.textContent=++n;setTimeout(()=>eyes[i].classList.remove('hit'),1800);
+});
+const els=[...document.querySelectorAll('[data-fr]')],btn=document.getElementById('lang');
+els.forEach(e=>e.dataset.en=e.textContent);
+let cur='en';
+const set=l=>{cur=l;document.documentElement.lang=l;els.forEach(e=>e.textContent=e.dataset[l]);btn.textContent=l==='en'?'Français':'English';btn.setAttribute('aria-label',l==='en'?'Passer en français':'Switch to English');try{localStorage.setItem('lang',l)}catch{}};
+btn.addEventListener('click',()=>set(cur==='en'?'fr':'en'));
+try{if(localStorage.getItem('lang')==='fr')set('fr')}catch{}
+}
+</script>
+</body>
+</html>
